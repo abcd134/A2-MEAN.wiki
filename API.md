@@ -1,4 +1,9 @@
-## Welcome to Assignment 2's API ##
-    Get Employee by ID
-  ****  URL:**** /todo/:employeeID
-    This gets all data for an single employee
+## Welcome to Assignment 2's API
+#### Get Employee by ID 
+
+
+* __URL Format:__ api/todo/:employeeID
+* __Example:__ localhost/api/todo/1
+   
+
+***
